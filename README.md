@@ -36,7 +36,7 @@ case you forgot
 
 don't forget to change the guild id in [main.rs](src/main.rs) if you want to self-host
 
-made by [laralove143] with [rust] using [twilight] and [sqlite], licensed MIT
+made by [lara] with [rust] using [twilight] and [sqlite], licensed MIT
 
 ## terms of service
 
@@ -64,7 +64,7 @@ these clauses override all other licenses:
 - the self-hosted bot may not be in over 5 guilds
 - you must direct the feedback/support requests to me
 
-[laralove143]: https://github.com/laralove143
+[lara]: https://lara.lv
 [rust]: https://www.rust-lang.org
 [twilight]: https://github.com/twilight-rs/twilight
 [sqlite]: https://sqlite.org
